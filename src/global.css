@@ -1,0 +1,72 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
+@import "tailwindcss/utilities.css";
+
+@import "nativewind/theme";
+
+/* Importing the layers individually skips Tailwind's automatic source detection. */
+@source "./**/*.{ts,tsx}";
+
+/* Design tokens from the published Krush Kandy Apptile app config (theme.colors.light +
+   theme.typography): primary #C9A19D, text #282828, Nunito Sans body, PT Serif headings. */
+@theme {
+  /* React Native maps fontWeight to a synthesized face, not to a sibling font file, and
+     expo-font registers name -> file with no weight metadata. So each weight is its own
+     family, exposed as a distinct utility (font-sans, font-sans-semibold, …). */
+  --font-sans: 'NunitoSans_400Regular';
+  --font-sans-medium: 'NunitoSans_500Medium';
+  --font-sans-semibold: 'NunitoSans_600SemiBold';
+  --font-sans-bold: 'NunitoSans_700Bold';
+  --font-serif: 'PTSerif_400Regular';
+  --font-serif-bold: 'PTSerif_700Bold';
+
+  --color-brand: #c9a19d;
+  --color-brand-soft: #f5edec;
+  --color-ink: #282828;
+  --color-muted: #6b6b6b;
+  --color-icon: #505050;
+  /* Card outlines and dividers — production uses one colour for both. */
+  --color-line: #d8dde1;
+  --color-surface: #f7f7f7;
+
+  /* Circular icon-button outline (account, cart, filter) — sampled from production. */
+  --color-control: #ced4da;
+
+  /* PDP — all sampled from the production product page. */
+  --color-scrim: rgba(0, 0, 0, 0.45);
+  --color-dot-inactive: #b0b6bd;
+  --color-danger: #cd414b;
+  /* Video controls: white circles with a hairline border and a dark slate icon. */
+  /* Modal backdrop — production dims the page to ~0.666 of its brightness. */
+  --color-backdrop: rgba(0, 0, 0, 0.33);
+  /* Logout is a deeper red than the low-stock warning. */
+  --color-logout: #c1121f;
+  /* The filter sheet dims harder than the cart sheet (measured 0.5 vs 0.33). */
+  --color-backdrop-strong: rgba(0, 0, 0, 0.5);
+  --color-hairline: #ebeef0;
+  --color-video-icon: #555e66;
+
+  /* Explicit rgba, not `bg-black/30`: Tailwind compiles alpha modifiers to
+     color-mix(), which React Native cannot parse, so the colour is dropped. */
+  --color-overlay: rgba(0, 0, 0, 0.3);
+
+  /* Clips comment sheet, which sits over the still-playing video. Same reason as above —
+     every one of these has to be spelled out rather than written as `bg-black/85`. */
+  --color-sheet-dark: rgba(0, 0, 0, 0.8);
+  --color-on-dark-fill: rgba(255, 255, 255, 0.2);
+  --color-on-dark-line: rgba(255, 255, 255, 0.15);
+  --color-on-dark-border: rgba(255, 255, 255, 0.3);
+  --color-on-dark-handle: rgba(255, 255, 255, 0.4);
+  --color-on-dark-muted: rgba(255, 255, 255, 0.6);
+
+  /* Live-sale replay cards. The Replay pill's red samples to the same value as
+     --color-danger; kept separate because they are unrelated meanings. */
+  --color-replay: #cd414b;
+  --color-viewer-pill: #232323;
+
+  /* Empty-state illustration. Sampled from production's empty-favourites box: #555e66 for
+     the body, #b0b6bd for the lid and motion lines. Those match --color-video-icon and
+     --color-dot-inactive by value only, so they are named for their own use here. */
+  --color-empty-icon: #555e66;
+  --color-empty-icon-soft: #b0b6bd;
+}

@@ -1,0 +1,907 @@
+{
+  "_comment": "Static Clips feed. Ten Shopify products that carry portrait video media, captured from the staging store. Likes and comment threads are placeholders \u2014 no backend serves them.",
+  "clips": [
+    {
+      "id": "clip-1",
+      "videoUrl": "https://fpstaging2.myshopify.com/cdn/shop/videos/c/vp/b9c0c570dafc414a8a09056f6f60de65/b9c0c570dafc414a8a09056f6f60de65.HD-1080p-2.5Mbps-89937478.mp4",
+      "posterUrl": "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/preview_images/b9c0c570dafc414a8a09056f6f60de65.thumbnail.0000000000.jpg?v=1785078443",
+      "likes": 24,
+      "comments": [
+        {
+          "id": "clip-1-c1",
+          "author": "Vicki Thompson",
+          "body": "Who won the Lexus"
+        },
+        {
+          "id": "clip-1-c2",
+          "author": "Dana R.",
+          "body": "Need this in every color \ud83d\ude0d"
+        }
+      ],
+      "product": {
+        "id": "gid://shopify/Product/8748216844425",
+        "handle": "pol-floral-embroidered-3-4-sleeve-v-neck-maxi-dress",
+        "title": "Restock! POL Floral Embroidered 3/4 Sleeve V Neck Maxi Dress",
+        "vendor": "POL",
+        "price": "64.9",
+        "currencyCode": "USD",
+        "compareAtPrice": null,
+        "descriptionHtml": "<p dir=\"ltr\"><span><strong>Details:</strong></span></p>\n<p data-start=\"0\" data-end=\"331\">This dress is pure joy. Bright embroidery, metallic stripes, and playful pink tassels bring so much energy to the aqua backdrop. The elastic waist adds just enough shape, while the oversized fit is relaxed and easy to wear. This one is fun, colorful, and guaranteed to stand out in a sea of ordinary dresses.</p>\n<p dir=\"ltr\"><strong>***FIT ADVICE - FIND YOUR PERFECT FIT***</strong></p>\n<p dir=\"ltr\"><span><strong>Fit:\u00a0</strong>Relaxed, oversized fit with an elastic waistband for easy shape and comfort. Stay with your true size for the full, flowy fit.</span><span><strong></strong></span></p>\n<p dir=\"ltr\"><span><strong>Size Chart</strong></span></p>\n<p dir=\"ltr\"><span>S: 2-8<br>M: 8-15<br>L: 15-18W</span></p>\n<p dir=\"ltr\"><span>Taylor (mid length hair) is wearing the small. She has an athletic figure.</span></p>\n<p dir=\"ltr\"><span><strong>Brand:</strong> POL</span><span><br></span><span></span><span><strong></strong></span><span><strong><br>Measurements:</strong>\u00a0</span><span></span><span></span><span>Size S: Bust 30\" Length 55\"</span><br></p>\n<p dir=\"ltr\"><strong>Fabric:</strong><span><strong> </strong>100% Viscose</span></p>",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/DSC07613_755b5be4-16ac-48c1-93dd-79dd7090f848.jpg?v=1785007670",
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/DSC07630_abd4ac71-ef42-413e-825b-6e189d234e4a.jpg?v=1785007670",
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/DSC07610_95237c1c-9ba2-429d-ba65-0b758cbab42a.jpg?v=1785007670",
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/DSC07620_86f18a73-3438-4ac9-afd6-f5cf85472058.jpg?v=1785007670",
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/DSC07626.jpg?v=1785007671"
+        ],
+        "options": [
+          {
+            "name": "Size",
+            "values": [
+              "S",
+              "M",
+              "L"
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/47683487072393",
+            "label": "S",
+            "availableForSale": true,
+            "quantityAvailable": 6,
+            "sellingPlan": null,
+            "selectedOptions": [
+              {
+                "name": "Size",
+                "value": "S"
+              }
+            ]
+          },
+          {
+            "id": "gid://shopify/ProductVariant/47683487105161",
+            "label": "M",
+            "availableForSale": true,
+            "quantityAvailable": 4,
+            "sellingPlan": null,
+            "selectedOptions": [
+              {
+                "name": "Size",
+                "value": "M"
+              }
+            ]
+          },
+          {
+            "id": "gid://shopify/ProductVariant/47683487137929",
+            "label": "L",
+            "availableForSale": true,
+            "quantityAvailable": 0,
+            "sellingPlan": null,
+            "selectedOptions": [
+              {
+                "name": "Size",
+                "value": "L"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "clip-2",
+      "videoUrl": "https://fpstaging2.myshopify.com/cdn/shop/videos/c/vp/3b02d01ede544f2fa7cdfe2d1ab7422b/3b02d01ede544f2fa7cdfe2d1ab7422b.HD-1080p-2.5Mbps-89937489.mp4",
+      "posterUrl": "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/preview_images/3b02d01ede544f2fa7cdfe2d1ab7422b.thumbnail.0000000000.jpg?v=1785078464",
+      "likes": 8,
+      "comments": [
+        {
+          "id": "clip-2-c1",
+          "author": "Megan Lyle",
+          "body": "Does this run true to size?"
+        }
+      ],
+      "product": {
+        "id": "gid://shopify/Product/8748217041033",
+        "handle": "striped-wide-leg-pants-with-lace-hem",
+        "title": "Striped Wide-leg Pants with Lace Hem",
+        "vendor": "Mello",
+        "price": "64.9",
+        "currencyCode": "USD",
+        "compareAtPrice": null,
+        "descriptionHtml": "<p dir=\"ltr\"><span><strong>Details:</strong></span></p>\n<p dir=\"ltr\"><meta charset=\"UTF-8\">Delicate lace takes these far beyond your everyday pull-on pants.<span> A soft seersucker feel and relaxed wide leg give them an easygoing look you'll love wearing, while side pockets are always a bonus. These won't be sitting in storage when the seasons change\u2014they're just as cute with a tank now as they are with sweaters and booties later.</span></p>\n<p dir=\"ltr\"><strong>***FIT ADVICE - FIND YOUR PERFECT FIT***</strong></p>\n<p dir=\"ltr\"><span><strong>Fit:</strong> <meta charset=\"UTF-8\">Runs true to size with a relaxed fit. If you're between sizes, you can size down. </span></p>\n<p dir=\"ltr\"><strong>Size Chart</strong></p>\n<p dir=\"ltr\"><span>S: 2-4<br>M: 6-8<br>L: 10-12</span></p>\n<p dir=\"ltr\"><span></span><span></span><span><strong>Brand:</strong> Mello</span></p>\n<p dir=\"ltr\"><span><strong>Measurements:</strong>\u00a0</span><span>Size S: Waist 26\"\u00a0 Inseam 27\"</span><br></p>\n<p dir=\"ltr\"><strong>Fabric: </strong>100% Polyester</p>",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/843F1E31-D2C6-4AF3-8873-265E1B9E57F1.jpg?v=1785007684",
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/BBC63F1C-6F9E-40BD-B868-050737FE94BB.jpg?v=1785007684",
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/4BBF8650-B4C8-4F8B-8DF8-FAAF34575EE4.jpg?v=1785007684",
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/233483D2-5D56-4C31-99BC-8286B0FC1561.jpg?v=1785007684",
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/219CBD33-CF49-4475-ABAE-6681AC6C3E00.jpg?v=1785007684",
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/S-L_Reg_Fit_Sizing_2-4.png?v=1785007684"
+        ],
+        "options": [
+          {
+            "name": "Size",
+            "values": [
+              "S",
+              "M",
+              "L"
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/47683487891593",
+            "label": "S",
+            "availableForSale": true,
+            "quantityAvailable": 10,
+            "sellingPlan": null,
+            "selectedOptions": [
+              {
+                "name": "Size",
+                "value": "S"
+              }
+            ]
+          },
+          {
+            "id": "gid://shopify/ProductVariant/47683487924361",
+            "label": "M",
+            "availableForSale": true,
+            "quantityAvailable": 10,
+            "sellingPlan": null,
+            "selectedOptions": [
+              {
+                "name": "Size",
+                "value": "M"
+              }
+            ]
+          },
+          {
+            "id": "gid://shopify/ProductVariant/47683487957129",
+            "label": "L",
+            "availableForSale": true,
+            "quantityAvailable": 10,
+            "sellingPlan": null,
+            "selectedOptions": [
+              {
+                "name": "Size",
+                "value": "L"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "clip-3",
+      "videoUrl": "https://fpstaging2.myshopify.com/cdn/shop/videos/c/vp/355b533b7ace4cc5bfb6c8d0422e01e2/355b533b7ace4cc5bfb6c8d0422e01e2.HD-1080p-2.5Mbps-89937465.mp4",
+      "posterUrl": "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/preview_images/355b533b7ace4cc5bfb6c8d0422e01e2.thumbnail.0000000000.jpg?v=1785078444",
+      "likes": 131,
+      "comments": [],
+      "product": {
+        "id": "gid://shopify/Product/8748219957385",
+        "handle": "tropical-vacation-print-long-sleeve-drop-waist-mini-dress",
+        "title": "Tropical Vacation Print Long Sleeve Drop Waist Mini Dress",
+        "vendor": "Sky To Moon",
+        "price": "94.9",
+        "currencyCode": "USD",
+        "compareAtPrice": null,
+        "descriptionHtml": "<p dir=\"ltr\"><strong>Details:</strong></p>\n<p dir=\"ltr\"><span>Vacation plans or not, this dress makes you want to find somewhere to wear it. A gorgeous tropical print, drop waist shape, and built-in shorts give it that fun mix of cute and practical. Lightweight enough for warm days, with a back button closure and subtle shoulder detail that make it feel extra special.</span></p>\n<p dir=\"ltr\"><strong>***FIT ADVICE - FIND YOUR PERFECT FIT***</strong></p>\n<p dir=\"ltr\"><span><strong>Fit:</strong> More of a petite fitted dress. Runs fitted through the body, so if you prefer more room, size up. The built-in shorts add comfort and coverage while keeping the fit easy to wear.</span></p>\n<p dir=\"ltr\"><span><strong>Size Chart</strong></span></p>\n<p dir=\"ltr\"><span>S: 00-0<br>M: 2-4<br>L: 6-8</span></p>\n<p dir=\"ltr\"><span>Kelsie (long brown hair) is wearing the small. She has a slim figure. </span><span><span class=\"Apple-tab-span\"> </span></span></p>\n<p dir=\"ltr\"><span><strong>Brand:</strong> Sky To Moon</span><span><br></span><span></span><span><strong></strong></span><span><strong><br>Measurements:</strong>\u00a0</span><span></span><span></span><span>Size S: Bust 40\" Length 30\"</span><br></p>\n<p dir=\"ltr\"><strong>Fabric:</strong><span><strong>\u00a0</strong>100% Polyester\u00a0</span></p>",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/133807C9-DF3F-4336-AA3E-833F5F0B8BFC.jpg?v=1785007905",
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/71901D2E-DB45-4F40-96B7-5FFC1E6A7225.jpg?v=1785007905",
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/010684A3-6E0A-4B37-B5A6-2D81AB8C7287.jpg?v=1785007905",
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/D7C126B0-9FC6-4F84-8078-BF65B67582E9.jpg?v=1785007905",
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/B966E6C8-198F-461C-AE0B-BEC1194E5DAA.jpg?v=1785007905",
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/0929F47D-441D-4056-AE22-55706A9606F5.jpg?v=1785007905"
+        ],
+        "options": [
+          {
+            "name": "Size",
+            "values": [
+              "S",
+              "M",
+              "L"
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/47683508338825",
+            "label": "S",
+            "availableForSale": true,
+            "quantityAvailable": 6,
+            "sellingPlan": null,
+            "selectedOptions": [
+              {
+                "name": "Size",
+                "value": "S"
+              }
+            ]
+          },
+          {
+            "id": "gid://shopify/ProductVariant/47683508371593",
+            "label": "M",
+            "availableForSale": true,
+            "quantityAvailable": 4,
+            "sellingPlan": null,
+            "selectedOptions": [
+              {
+                "name": "Size",
+                "value": "M"
+              }
+            ]
+          },
+          {
+            "id": "gid://shopify/ProductVariant/47683508404361",
+            "label": "L",
+            "availableForSale": true,
+            "quantityAvailable": 2,
+            "sellingPlan": null,
+            "selectedOptions": [
+              {
+                "name": "Size",
+                "value": "L"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "clip-4",
+      "videoUrl": "https://fpstaging2.myshopify.com/cdn/shop/videos/c/vp/7c9f987bf51c4cf78c1c794294924d67/7c9f987bf51c4cf78c1c794294924d67.SD-480p-0.9Mbps-89944207.mp4",
+      "posterUrl": "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/preview_images/7c9f987bf51c4cf78c1c794294924d67.thumbnail.0000000000.jpg?v=1785086038",
+      "likes": 47,
+      "comments": [
+        {
+          "id": "clip-4-c1",
+          "author": "Brooke A.",
+          "body": "The clasp on this is so pretty"
+        },
+        {
+          "id": "clip-4-c2",
+          "author": "Sam",
+          "body": "Restock please!!"
+        },
+        {
+          "id": "clip-4-c3",
+          "author": "Kayla M.",
+          "body": "Wore mine yesterday, so many compliments"
+        }
+      ],
+      "product": {
+        "id": "gid://shopify/Product/8748220448905",
+        "handle": "tova-milli-necklace-4",
+        "title": "TOVA Milli Teardrop Pendant Necklace",
+        "vendor": "TOVA",
+        "price": "76.9",
+        "currencyCode": "USD",
+        "compareAtPrice": null,
+        "descriptionHtml": "<p dir=\"ltr\"><strong>Details:</strong></p>\n<p dir=\"ltr\"><span>A statement necklace doesn't have to be oversized to steal the show. The vibrant teardrop crystal paired with the delicate tennis chain feels classic with just enough drama to make every outfit look a little more luxurious. Available in four stunning colorways, there's one for every mood and every occasion.</span></p>\n<p dir=\"ltr\"><span><strong>Brand</strong>: </span><span>TOVA</span></p>\n<p dir=\"ltr\"><strong>Measurements</strong>: 13\" + 3\" Extender</p>\n<p dir=\"ltr\"><span><strong>About the Brand:\u00a0</strong>Each piece of TOVA jewelry is meticulously handcrafted using high-quality crystals, semi-precious stones, hand-painted enamels, and hypoallergenic components \u2014 brought together in unexpected color combinations and textures that give every design a playful, jaw-dropping edge.</span></p>\n<p dir=\"ltr\"><span><strong>Manufacturer Warranty:</strong> If any TOVA jewelry breaks within 30 days of purchase, please email Freckled Poppy customer service at help@freckledpoppy.com. Repairs are subject to material availability.</span></p>\n<p dir=\"ltr\"><span>Final sale</span></p>",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/355D321D-467B-4386-9068-139FE0153367.png?v=1785007936",
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/B3E74EBB-557C-4508-8DCA-E05CEA634739.png?v=1785007936",
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/BF49C301-33FC-4F12-9D80-FE20D3BAB136.png?v=1785007936",
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/A35A2E53-4EF8-430E-9ECC-7F0B6A87607D.png?v=1785007936",
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/AA6AB621-5106-46C6-9816-DA9C800687EF.png?v=1785007937",
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/1C2C5B64-3F5D-479C-99A3-FB6AA3DA1F18.png?v=1785007936"
+        ],
+        "options": [
+          {
+            "name": "Color",
+            "values": [
+              "Clear",
+              "Rose",
+              "Amethyst",
+              "Light Rose"
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/47683510698121",
+            "label": "Clear",
+            "availableForSale": true,
+            "quantityAvailable": 4,
+            "sellingPlan": null,
+            "selectedOptions": [
+              {
+                "name": "Color",
+                "value": "Clear"
+              }
+            ]
+          },
+          {
+            "id": "gid://shopify/ProductVariant/47683510730889",
+            "label": "Rose",
+            "availableForSale": true,
+            "quantityAvailable": 5,
+            "sellingPlan": null,
+            "selectedOptions": [
+              {
+                "name": "Color",
+                "value": "Rose"
+              }
+            ]
+          },
+          {
+            "id": "gid://shopify/ProductVariant/47683510763657",
+            "label": "Amethyst",
+            "availableForSale": true,
+            "quantityAvailable": 0,
+            "sellingPlan": null,
+            "selectedOptions": [
+              {
+                "name": "Color",
+                "value": "Amethyst"
+              }
+            ]
+          },
+          {
+            "id": "gid://shopify/ProductVariant/47683510796425",
+            "label": "Light Rose",
+            "availableForSale": true,
+            "quantityAvailable": 0,
+            "sellingPlan": null,
+            "selectedOptions": [
+              {
+                "name": "Color",
+                "value": "Light Rose"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "clip-5",
+      "videoUrl": "https://fpstaging2.myshopify.com/cdn/shop/videos/c/vp/1d6d14844f8349e0a5fc3d83742f5493/1d6d14844f8349e0a5fc3d83742f5493.HD-1080p-2.5Mbps-89937493.mp4",
+      "posterUrl": "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/preview_images/1d6d14844f8349e0a5fc3d83742f5493.thumbnail.0000000000.jpg?v=1785078461",
+      "likes": 3,
+      "comments": [
+        {
+          "id": "clip-5-c1",
+          "author": "Priya N.",
+          "body": "Is the boxy fit cropped?"
+        }
+      ],
+      "product": {
+        "id": "gid://shopify/Product/8748221235337",
+        "handle": "plus-reg-short-sleeve-bubblegum-crab-summer-graphic-tee",
+        "title": "Plus/Reg Short Sleeve Bubblegum Crab Beachy Graphic Tee",
+        "vendor": "Freckled Poppy Graphic",
+        "price": "34.9",
+        "currencyCode": "USD",
+        "compareAtPrice": null,
+        "descriptionHtml": "<p dir=\"ltr\"><strong>Details:</strong></p>\n<p dir=\"ltr\"><span>Some graphic tees just make people smile. The playful beach-inspired design has that fun, carefree feel that belongs with sunny days and salty air. Printed using DTG on a Comfort Colors tee, the graphic has a soft, lived-in finish that blends into the fabric instead of sitting on top. Throw it on with denim, cutoffs, or over a swimsuit and call it a good day.</span></p>\n<p dir=\"ltr\"><strong>***FIT ADVICE - FIND YOUR PERFECT FIT***</strong></p>\n<p dir=\"ltr\"><span><strong>Fit: </strong>This has with a relaxed unisex fit. Stay with your true size for an everyday fit, or size up for an oversized look. The classic tee offers a longer, traditional fit, while the boxy fit has a shorter length with a roomier body.</span></p>\n<p dir=\"ltr\">Kelsie (long brown hair) is a TTS small wearing the medium for a roomy, trendy fit. She has a slim figure.</p>\n<p dir=\"ltr\"><span><strong>Brand:</strong>\u00a0Comfort Colors</span><span><br></span><span></span><span><strong></strong></span><span><strong><br>Measurements:</strong></span><br></p>\n<p dir=\"ltr\"><span>Size S: Bust 34\" Length 26\"<br>Size: 2XL: Bust 52\" Length: 35.5\"<strong><br></strong></span></p>\n<p dir=\"ltr\"><span><span style=\"font-size: 0.875rem;\">Boxy: Size S: Bust 36\" Length 20\"</span></span></p>\n<p dir=\"ltr\"><strong>Fabric:</strong><span><strong>\u00a0</strong>100% Cotton\u00a0</span></p>\n<p>**Freckled Poppy Graphics are MADE TO ORDER, which may impact standard shipping timelines. **</p>\n<p>\u00a0</p>",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/DSC06258_13a199ce-b6e5-402e-959e-06a12f94aecb.jpg?v=1785007986",
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/IMG-5834.png?v=1785007986",
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/DSC06257_965b25ce-f613-4074-961c-3b9030f25b2d.jpg?v=1785007986"
+        ],
+        "options": [
+          {
+            "name": "Style",
+            "values": [
+              "T-Shirt",
+              "Boxy"
+            ]
+          },
+          {
+            "name": "Size",
+            "values": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "2XL",
+              "3XL",
+              "4XL"
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/47683514302601",
+            "label": "T-Shirt / S",
+            "availableForSale": true,
+            "quantityAvailable": 1000,
+            "sellingPlan": null,
+            "selectedOptions": [
+              {
+                "name": "Style",
+                "value": "T-Shirt"
+              },
+              {
+                "name": "Size",
+                "value": "S"
+              }
+            ]
+          },
+          {
+            "id": "gid://shopify/ProductVariant/47683514335369",
+            "label": "T-Shirt / M",
+            "availableForSale": true,
+            "quantityAvailable": 999,
+            "sellingPlan": null,
+            "selectedOptions": [
+              {
+                "name": "Style",
+                "value": "T-Shirt"
+              },
+              {
+                "name": "Size",
+                "value": "M"
+              }
+            ]
+          },
+          {
+            "id": "gid://shopify/ProductVariant/47683514368137",
+            "label": "T-Shirt / L",
+            "availableForSale": true,
+            "quantityAvailable": 997,
+            "sellingPlan": null,
+            "selectedOptions": [
+              {
+                "name": "Style",
+                "value": "T-Shirt"
+              },
+              {
+                "name": "Size",
+                "value": "L"
+              }
+            ]
+          },
+          {
+            "id": "gid://shopify/ProductVariant/47683514400905",
+            "label": "T-Shirt / XL",
+            "availableForSale": true,
+            "quantityAvailable": 1000,
+            "sellingPlan": null,
+            "selectedOptions": [
+              {
+                "name": "Style",
+                "value": "T-Shirt"
+              },
+              {
+                "name": "Size",
+                "value": "XL"
+              }
+            ]
+          },
+          {
+            "id": "gid://shopify/ProductVariant/47683514433673",
+            "label": "T-Shirt / 2XL",
+            "availableForSale": true,
+            "quantityAvailable": 1000,
+            "sellingPlan": null,
+            "selectedOptions": [
+              {
+                "name": "Style",
+                "value": "T-Shirt"
+              },
+              {
+                "name": "Size",
+                "value": "2XL"
+              }
+            ]
+          },
+          {
+            "id": "gid://shopify/ProductVariant/47683514466441",
+            "label": "T-Shirt / 3XL",
+            "availableForSale": true,
+            "quantityAvailable": 999,
+            "sellingPlan": null,
+            "selectedOptions": [
+              {
+                "name": "Style",
+                "value": "T-Shirt"
+              },
+              {
+                "name": "Size",
+                "value": "3XL"
+              }
+            ]
+          },
+          {
+            "id": "gid://shopify/ProductVariant/47683514499209",
+            "label": "T-Shirt / 4XL",
+            "availableForSale": true,
+            "quantityAvailable": 1000,
+            "sellingPlan": null,
+            "selectedOptions": [
+              {
+                "name": "Style",
+                "value": "T-Shirt"
+              },
+              {
+                "name": "Size",
+                "value": "4XL"
+              }
+            ]
+          },
+          {
+            "id": "gid://shopify/ProductVariant/47683514531977",
+            "label": "Boxy / S",
+            "availableForSale": true,
+            "quantityAvailable": 1000,
+            "sellingPlan": null,
+            "selectedOptions": [
+              {
+                "name": "Style",
+                "value": "Boxy"
+              },
+              {
+                "name": "Size",
+                "value": "S"
+              }
+            ]
+          },
+          {
+            "id": "gid://shopify/ProductVariant/47683514564745",
+            "label": "Boxy / M",
+            "availableForSale": true,
+            "quantityAvailable": 996,
+            "sellingPlan": null,
+            "selectedOptions": [
+              {
+                "name": "Style",
+                "value": "Boxy"
+              },
+              {
+                "name": "Size",
+                "value": "M"
+              }
+            ]
+          },
+          {
+            "id": "gid://shopify/ProductVariant/47683514597513",
+            "label": "Boxy / L",
+            "availableForSale": true,
+            "quantityAvailable": 998,
+            "sellingPlan": null,
+            "selectedOptions": [
+              {
+                "name": "Style",
+                "value": "Boxy"
+              },
+              {
+                "name": "Size",
+                "value": "L"
+              }
+            ]
+          },
+          {
+            "id": "gid://shopify/ProductVariant/47683514630281",
+            "label": "Boxy / XL",
+            "availableForSale": true,
+            "quantityAvailable": 999,
+            "sellingPlan": null,
+            "selectedOptions": [
+              {
+                "name": "Style",
+                "value": "Boxy"
+              },
+              {
+                "name": "Size",
+                "value": "XL"
+              }
+            ]
+          },
+          {
+            "id": "gid://shopify/ProductVariant/47683514663049",
+            "label": "Boxy / 2XL",
+            "availableForSale": true,
+            "quantityAvailable": 999,
+            "sellingPlan": null,
+            "selectedOptions": [
+              {
+                "name": "Style",
+                "value": "Boxy"
+              },
+              {
+                "name": "Size",
+                "value": "2XL"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "clip-6",
+      "videoUrl": "https://fpstaging2.myshopify.com/cdn/shop/videos/c/vp/368ccb27d0e44d03afee9cb79a58d317/368ccb27d0e44d03afee9cb79a58d317.HD-1080p-2.5Mbps-89937458.mp4",
+      "posterUrl": "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/preview_images/368ccb27d0e44d03afee9cb79a58d317.thumbnail.0000000000.jpg?v=1785078419",
+      "likes": 62,
+      "comments": [
+        {
+          "id": "clip-6-c1",
+          "author": "Hannah",
+          "body": "Just ordered \ud83d\ude4c"
+        }
+      ],
+      "product": {
+        "id": "gid://shopify/Product/8748221464713",
+        "handle": "treasure-jewels-star-of-the-sea-necklace",
+        "title": "Treasure Jewels Star of the Sea Necklace",
+        "vendor": "Treasure Jewels",
+        "price": "35.9",
+        "currencyCode": "USD",
+        "compareAtPrice": null,
+        "descriptionHtml": "<p><strong>Details:</strong></p>\n<p><meta charset=\"UTF-8\"><span>A little piece of summer you can wear all year long. The colorful beads and playful starfish pendant bring all the beach day vibes, making this such a fun necklace to throw on with a simple tee, a sundress, or your favorite vacation outfit. It\u2019s that kind of piece that instantly makes you feel like you should be somewhere near the water.</span></p>\n<p><strong>Brand:\u00a0</strong>Treasure Jewels\u00a0</p>\n<p><strong>Measurements</strong>: Length: 16\"+2.5\" Extender</p>\n<p><strong>Materials:</strong> Gold Plating, Beads<br><meta charset=\"UTF-8\"></p>\n<p><strong>Manufacturer Warranty: </strong>Treasure Jewels stands by their products, offering a 7 day return window for products received defective or damaged. Please email Freckled Poppy customer service at help@freckledpoppy.com within 7 days of receiving the item.<br></p>\n<p>Final Sale</p>",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/440920DC-A0E5-47A9-95E8-9A90F2FD4D5A.png?v=1785007999"
+        ],
+        "options": [],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/47683515646089",
+            "label": "Default Title",
+            "availableForSale": true,
+            "quantityAvailable": 19,
+            "sellingPlan": null,
+            "selectedOptions": [
+              {
+                "name": "Title",
+                "value": "Default Title"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "clip-7",
+      "videoUrl": "https://fpstaging2.myshopify.com/cdn/shop/videos/c/vp/594f29780d6e4ceebc1b051b8ddfd01e/594f29780d6e4ceebc1b051b8ddfd01e.SD-480p-0.9Mbps-89944192.mp4",
+      "posterUrl": "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/preview_images/594f29780d6e4ceebc1b051b8ddfd01e.thumbnail.0000000000.jpg?v=1785086034",
+      "likes": 19,
+      "comments": [],
+      "product": {
+        "id": "gid://shopify/Product/8748221661321",
+        "handle": "burgundy-stripe-long-sleeve-button-down-cardigan",
+        "title": "Burgundy Stripe Long Sleeve Button Down Cardigan",
+        "vendor": "Mod Ref",
+        "price": "64.9",
+        "currencyCode": "USD",
+        "compareAtPrice": null,
+        "descriptionHtml": "<p dir=\"ltr\"><span><strong>Details:</strong></span></p>\n<p dir=\"ltr\"><span>The burgundy and pink stripes are what make this one so easy to fall for. Soft, comfortable, and easy to wear, it works just as well buttoned up as a sweater as it does layered over your favorite basics. One of those pieces you'll reach for from the first cool day of fall all the way through spring.</span></p>\n<p dir=\"ltr\"><strong>***FIT ADVICE - FIND YOUR PERFECT FIT***</strong></p>\n<p dir=\"ltr\"><span><strong>Fit: </strong>Runs true to size with a soft, comfortable fit. Stay with your true size for the intended look.</span></p>\n<p dir=\"ltr\"><span>Kelsie (long brown hair) is wearing the small. She has a slim figure. </span><span><span class=\"Apple-tab-span\"> </span></span></p>\n<p dir=\"ltr\"><span><strong>Brand:</strong> Mod Ref</span><span><br></span><span></span><span><strong></strong></span><span><strong><br>Measurements:</strong>\u00a0</span><span></span><span></span><span>Size S: Bust 38\" Length 22\"</span><br></p>\n<p dir=\"ltr\"><strong>Fabric:</strong><span><strong> </strong>70% Cotton, 30% Nylon</span></p>",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/6BE44B85-77B1-43E6-80BB-E3357121E244.jpg?v=1785008013",
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/981CA758-3883-42D9-B6F0-29DF066ED428.jpg?v=1785008014",
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/47522C28-00C1-4350-8EE9-DC4991DF2175.jpg?v=1785008014",
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/F59DC141-9BD6-4EB3-89D9-B7226C08FBFB.jpg?v=1785008014",
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/DB394AC0-FDC8-4E10-A262-B1D03A64E958.jpg?v=1785008014"
+        ],
+        "options": [
+          {
+            "name": "Size",
+            "values": [
+              "S",
+              "M",
+              "L"
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/47683516661897",
+            "label": "S",
+            "availableForSale": true,
+            "quantityAvailable": 1,
+            "sellingPlan": null,
+            "selectedOptions": [
+              {
+                "name": "Size",
+                "value": "S"
+              }
+            ]
+          },
+          {
+            "id": "gid://shopify/ProductVariant/47683516694665",
+            "label": "M",
+            "availableForSale": true,
+            "quantityAvailable": 2,
+            "sellingPlan": null,
+            "selectedOptions": [
+              {
+                "name": "Size",
+                "value": "M"
+              }
+            ]
+          },
+          {
+            "id": "gid://shopify/ProductVariant/47683516727433",
+            "label": "L",
+            "availableForSale": true,
+            "quantityAvailable": 0,
+            "sellingPlan": null,
+            "selectedOptions": [
+              {
+                "name": "Size",
+                "value": "L"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "clip-8",
+      "videoUrl": "https://fpstaging2.myshopify.com/cdn/shop/videos/c/vp/cd5d4c04bca247398559303d9069fbda/cd5d4c04bca247398559303d9069fbda.SD-480p-0.9Mbps-89944190.mp4",
+      "posterUrl": "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/preview_images/cd5d4c04bca247398559303d9069fbda.thumbnail.0000000000.jpg?v=1785086024",
+      "likes": 205,
+      "comments": [
+        {
+          "id": "clip-8-c1",
+          "author": "Leah Winters",
+          "body": "Been waiting on this one"
+        },
+        {
+          "id": "clip-8-c2",
+          "author": "Tori",
+          "body": "Gorgeous layered with the star necklace"
+        }
+      ],
+      "product": {
+        "id": "gid://shopify/Product/8748221890697",
+        "handle": "18k-gold-tennis-choker-necklace",
+        "title": "18K Gold Tennis Choker Necklace",
+        "vendor": "Brenda Grands Jewelry",
+        "price": "58.9",
+        "currencyCode": "USD",
+        "compareAtPrice": null,
+        "descriptionHtml": "<p>\u00a0</p>\n<p><strong>Details:</strong></p>\n<p><span>The fine tennis chain gives you that everyday sparkle without feeling overdone, and the 18K gold finish over a solid brass base makes it a piece you'll be happy to have in your collection. Beautiful on its own and even better layered.</span><strong></strong></p>\n<p><strong>Brand: </strong>Brenda Grands Jewelry</p>\n<p><strong>Measurements</strong>: Length:\u00a0 12.5\"+3\" Extender</p>\n<p><strong>Materials: </strong>Solid Brass base metal, Coated with 18-24K gold with an extra protective layer<br><strong></strong></p>\n<p><strong>Manufacturer Warranty:</strong> Brenda Grands Jewelry provides a warranty for all its jewelry against damage from manufacturing defects. Please email help@freckledpoppy.com for assistance.<br></p>\n<p>Final Sale</p>",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/DSC01198-3_1a953200-0dc7-4dc4-8d96-06781a89712e.jpg?v=1785008027",
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/DSC01199-3_79d16097-0009-4acc-b908-4b571c002678.jpg?v=1785008028",
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/DSC01200-3_f755cab7-801d-4100-87c8-6720917d52fa.jpg?v=1785008027"
+        ],
+        "options": [],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/47683517710473",
+            "label": "Default Title",
+            "availableForSale": true,
+            "quantityAvailable": 11,
+            "sellingPlan": null,
+            "selectedOptions": [
+              {
+                "name": "Title",
+                "value": "Default Title"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "clip-9",
+      "videoUrl": "https://fpstaging2.myshopify.com/cdn/shop/videos/c/vp/7a5981eeb4db426481d910a86be072f0/7a5981eeb4db426481d910a86be072f0.SD-480p-0.9Mbps-89944212.mp4",
+      "posterUrl": "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/preview_images/7a5981eeb4db426481d910a86be072f0.thumbnail.0000000000.jpg?v=1785086046",
+      "likes": 11,
+      "comments": [
+        {
+          "id": "clip-9-c1",
+          "author": "Jess",
+          "body": "Worth every penny"
+        }
+      ],
+      "product": {
+        "id": "gid://shopify/Product/8748221989001",
+        "handle": "tova-sisi-crystal-pendant-necklace",
+        "title": "TOVA Sisi Crystal Pendant Necklace",
+        "vendor": "TOVA",
+        "price": "154.9",
+        "currencyCode": "USD",
+        "compareAtPrice": null,
+        "descriptionHtml": "<p dir=\"ltr\"><span><strong>Details:</strong></span></p>\n<p dir=\"ltr\"><span>The vibrant crystal centerpiece instantly draws the eye, while sparkling blue accents add just the right amount of color and dimension. Finished with TOVA's signature attention to detail, it's a piece that feels truly special every time it's worn.</span></p>\n<p dir=\"ltr\"><span><strong>Brand</strong>: </span><span>TOVA</span></p>\n<p dir=\"ltr\"><strong>Measurements</strong>: 16\" + 4.5\" Extender</p>\n<p dir=\"ltr\"><span><strong>About the Brand: </strong>TOVA jewelry isn't just something you wear; it's how you tell your story. Each piece is meticulously handcrafted in Canada using high-quality crystals, semi-precious stones, hand-painted enamels, and hypoallergenic components \u2014 brought together in unexpected color combinations and textures that give every design a playful, jaw-dropping edge.</span></p>\n<p dir=\"ltr\"><span><strong>Manufacturer Warranty:</strong> If any TOVA jewelry breaks within 30 days of purchase, please email Freckled Poppy customer service at help@freckledpoppy.com. Repairs are subject to material availability.</span></p>\n<p dir=\"ltr\"><span>Final sale</span></p>",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/6BB5E89E-4825-4EE7-9129-63CE278B1ABD.png?v=1785008034",
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/F042560E-0880-48D9-9932-80BBCD659007.jpg?v=1785008034",
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/7191532E-EF48-4376-BBDD-07818041F785.png?v=1785008034",
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/DSC00258-3.jpg?v=1785008034"
+        ],
+        "options": [],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/47683519676553",
+            "label": "Default Title",
+            "availableForSale": true,
+            "quantityAvailable": 3,
+            "sellingPlan": null,
+            "selectedOptions": [
+              {
+                "name": "Title",
+                "value": "Default Title"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "clip-10",
+      "videoUrl": "https://fpstaging2.myshopify.com/cdn/shop/videos/c/vp/d85258db88724efaa4a0d8f0625f49ae/d85258db88724efaa4a0d8f0625f49ae.HD-1080p-3.3Mbps-89937463.mp4",
+      "posterUrl": "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/preview_images/d85258db88724efaa4a0d8f0625f49ae.thumbnail.0000000000.jpg?v=1785078443",
+      "likes": 88,
+      "comments": [
+        {
+          "id": "clip-10-c1",
+          "author": "Amanda K.",
+          "body": "What size is she wearing?"
+        },
+        {
+          "id": "clip-10-c2",
+          "author": "Freckled Poppy",
+          "body": "She has the small on! \ud83d\udc95"
+        }
+      ],
+      "product": {
+        "id": "gid://shopify/Product/8748222152841",
+        "handle": "floral-patchwork-sleeveless-midi-dress",
+        "title": "Floral Patchwork Sleeveless Midi Dress",
+        "vendor": "Sky To Moon",
+        "price": "88.9",
+        "currencyCode": "USD",
+        "compareAtPrice": null,
+        "descriptionHtml": "<p dir=\"ltr\"><span><strong>Details:</strong></span></p>\n<p dir=\"ltr\"><span>A floral dress that actually gives you something to talk about. The patchwork print is full of pretty little details, and the drop waist shape gives it that fun, flowy look that makes you want to twirl around a little. Smocked through the waist for a comfortable fit, with a lined skirt that makes it ready for vacations, brunch dates, and all the sunny day plans.</span></p>\n<p dir=\"ltr\"><strong>***FIT ADVICE - FIND YOUR PERFECT FIT***</strong></p>\n<p dir=\"ltr\"><span><strong>Fit:\u00a0</strong>True to size fit, but runs on the smaller side. Between sizes that is not busty, can size down. The smocked waist gives stretch through the middle while keeping the fitted shape of the dress.</span></p>\n<p dir=\"ltr\"><span><strong>Size Chart</strong></span></p>\n<p dir=\"ltr\"><span>S: 0-2<br>M: 2-4<br>L: 6-8</span></p>\n<p dir=\"ltr\"><span>Kelsie (long brown hair) is wearing the small. She has a slim figure. </span><span><span class=\"Apple-tab-span\"> </span></span></p>\n<p dir=\"ltr\"><span><strong>Brand:</strong> Sky To Moon</span><span><br></span><span></span><span><strong></strong></span><span><strong><br>Measurements:</strong>\u00a0</span><span></span><span></span><span>Size S: Bust 26\" Length 49\"</span><br></p>\n<p dir=\"ltr\"><strong>Fabric:</strong><span><strong>\u00a0</strong>100% Rayon</span></p>",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/E5821B60-D802-4725-BB52-65F6FBE88804.jpg?v=1785008044",
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/E4D0EC1C-4C3C-43A3-BC05-13CAF6EF2DE1.jpg?v=1785008044",
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/612B4DB8-49AA-4C5B-9FAD-1524E2E24953.jpg?v=1785008043",
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/3402C00B-4521-4A3B-B5AC-29AF5878C791.jpg?v=1785008043",
+          "https://cdn.shopify.com/s/files/1/0768/5351/0281/files/08D269D5-7AA5-4ECC-868B-84267E4A5E26.jpg?v=1785008043"
+        ],
+        "options": [
+          {
+            "name": "Size",
+            "values": [
+              "S",
+              "M",
+              "L"
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "id": "gid://shopify/ProductVariant/47683520626825",
+            "label": "S",
+            "availableForSale": true,
+            "quantityAvailable": 5,
+            "sellingPlan": null,
+            "selectedOptions": [
+              {
+                "name": "Size",
+                "value": "S"
+              }
+            ]
+          },
+          {
+            "id": "gid://shopify/ProductVariant/47683520659593",
+            "label": "M",
+            "availableForSale": true,
+            "quantityAvailable": 4,
+            "sellingPlan": null,
+            "selectedOptions": [
+              {
+                "name": "Size",
+                "value": "M"
+              }
+            ]
+          },
+          {
+            "id": "gid://shopify/ProductVariant/47683520692361",
+            "label": "L",
+            "availableForSale": true,
+            "quantityAvailable": 0,
+            "sellingPlan": null,
+            "selectedOptions": [
+              {
+                "name": "Size",
+                "value": "L"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
