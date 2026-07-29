@@ -64,7 +64,7 @@ const config: ExpoConfig = {
         // `imageWidth` in the middle of `backgroundColor`. Android 12+ cannot do full-bleed at
         // all — its system splash is a solid colour plus a masked centre icon — so the colour
         // below is what Android actually shows.
-        backgroundColor: '#0E4677',
+        backgroundColor: '#fafbfc',
         image: './assets/images/splash.png',
         resizeMode: 'cover',
         enableFullScreenImage_legacy: true,
